@@ -14,6 +14,12 @@
 | DeepSeek Harness | Opcional | Docker Compose profile `harness` | 3081 | Agente de código, via Access |
 | dsh-files | Opcional | Docker Compose profile `harness` | 3082 | Preview HTTP read-only dos arquivos gerados pelo DSH (`DSH_STORAGES_DIR`); publicado por path sob o hostname do DSH web, mesmo Access |
 
+## Autenticação e volumes persistentes
+
+- LiteLLM exige uma chave mestra em `infra/docker/.env.litellm` com a variável `LITELLM_MASTER_KEY`. Clientes da API enviam a chave no cabeçalho `Authorization: Bearer`.
+- DeepSeek Harness exige autenticação no painel web. A URL de primeiro acesso com token aparece no log do container e deve ser tratada como credencial.
+- Os volumes de estado do n8n, Open WebUI, DeepSeek Harness e CarWatch DB são externos ao Compose. Em uma instalação nova, crie o volume correspondente antes de iniciar cada serviço. Em um ambiente existente, aponte as variáveis de volume nos arquivos de ambiente para os volumes com dados, conforme o manifesto.
+
 ## Ordem de instalação
 
 1. Ollama (Docker)
