@@ -41,10 +41,10 @@ def test_model_selection_is_exact_and_never_uses_arbitrary_installed_model(monke
     monkeypatch.setattr(
         agent,
         "check_ollama",
-        lambda *_: ["qwen3:32b", "nomic-embed-text:latest", "qwen3:8b"],
+        lambda *_: ["qwen3:32b", "nomic-embed-text:latest", "qwen3.5:latest"],
     )
 
-    assert agent.pick_models(cfg, logger()) == ["qwen3:8b"]
+    assert agent.pick_models(cfg, logger()) == ["qwen3.5:latest"]
 
 
 def test_ollama_request_has_resource_limits_thinking_disabled_and_schema(monkeypatch):
