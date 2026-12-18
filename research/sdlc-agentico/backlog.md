@@ -271,6 +271,177 @@ Detalhes adicionais em [feedback.md](../feedback.md).
 
 ## Novos itens pendentes de avaliacao
 
+### Pesquisa de 2026-11-20
+
+### Goose AI Coding Assistant
+- **Tipo:** coding_agent
+- **Relevancia SDLC:** 4/5
+- **Viabilidade HW:** 5/5
+- **Descricao:** An open-source AI coding assistant that can be run locally with Ollama, offering a complete setup for developers seeking self-hosted solutions.
+- **Fonte:** https://shattered.io/goose-ai-coding-assistant-local-ollama-12-steps-2026/
+
+### LM Studio Bionic
+- **Tipo:** infrastructure
+- **Relevancia SDLC:** 3/5
+- **Viabilidade HW:** 5/5
+- **Descricao:** A local AI agent for Windows files and code with key privacy and backup limits, offering a fully local solution for developers.
+- **Fonte:** https://windowsforum.com/news/lm-studio-bionic-local-ai-agent-for-windows-files-and-code-with-key-privacy-and-backup-limits.453253/
+
+
+### Pesquisa de 2026-11-13
+
+### Hermes Agent
+- **Tipo:** coding_agent
+- **Relevancia SDLC:** 4/5
+- **Viabilidade HW:** 4/5
+- **Descricao:** An open-source AI agent with persistent memory that supports web search, page extraction, and local terminal command execution.
+- **Fonte:** https://www.hermes-agent.org/
+
+### Codex CLI
+- **Tipo:** coding_agent
+- **Relevancia SDLC:** 3/5
+- **Viabilidade HW:** 4/5
+- **Descricao:** A command-line interface for agentic coding tasks, integrated with open-source agent harnesses.
+- **Fonte:** https://www.marktechpost.com/2026/09/18/best-open-source-agent-harnesses-for-local-llms-in-2026/
+
+### n8n
+- **Tipo:** orchestrator
+- **Relevancia SDLC:** 4/5
+- **Viabilidade HW:** 5/5
+- **Descricao:** A powerful workflow automation tool that integrates with Ollama for local LLM-based SDLC automation and orchestration.
+- **Fonte:** https://www.storagereview.com/best/local-llm-tools
+
+### Qdrant
+- **Tipo:** infrastructure
+- **Relevancia SDLC:** 2/5
+- **Viabilidade HW:** 4/5
+- **Descricao:** A vector database that supports RAG (Retrieval-Augmented Generation) for enhancing local LLM-based coding agents.
+- **Fonte:** https://www.storagereview.com/best/local-llm-tools
+
+
+### Pesquisa de 2026-11-06
+
+### Drydock
+- **Tipo:** infrastructure
+- **Relevancia SDLC:** 5/5
+- **Viabilidade HW:** 4/5
+- **Descricao:** An open-source LLM-powered software development workflow framework that automates multiple SDLC phases, including planning and implementation.
+- **Fonte:** https://www.reddit.com/r/ClaudeWorkflows/comments/1w2p85z/workflow_drydock_an_opensource_llmpowered/
+
+### AutoDev Studio
+- **Tipo:** infrastructure
+- **Relevancia SDLC:** 5/5
+- **Viabilidade HW:** 4/5
+- **Descricao:** A multi-agent SDLC harness for cost-effective software development, providing open-source tools for managing LLM-driven workflows.
+- **Fonte:** https://www.reddit.com/r/ClaudeWorkflows/comments/1v893cb/workflow_autodev_studio_multiagent_sdlc_harness/
+
+
+### Pesquisa de 2026-10-23
+
+### Qwen 3
+- **Tipo:** model
+- **Relevancia SDLC:** 4/5
+- **Viabilidade HW:** 4/5
+- **Descricao:** A large language model with strong capabilities in agentic coding and tool use, recommended for new setups.
+- **Fonte:** https://atomic.chat/blog/guides/best-local-llms-for-coding
+
+### Intent
+- **Tipo:** coding_agent
+- **Relevancia SDLC:** 4/5
+- **Viabilidade HW:** 5/5
+- **Descricao:** A spec-driven coding agent that contrasts with OpenCode, offering alternative approaches to code generation and review.
+- **Fonte:** https://www.augmentcode.com/tools/intent-vs-opencode
+
+### Beam
+- **Tipo:** model
+- **Relevancia SDLC:** 4/5
+- **Viabilidade HW:** 4/5
+- **Descricao:** An open model by Reflection, designed for agentic coding and capable of handling complex development tasks.
+- **Fonte:** https://ollama.com/search?q=coding
+
+### Ornith
+- **Tipo:** model
+- **Relevancia SDLC:** 4/5
+- **Viabilidade HW:** 4/5
+- **Descricao:** A self-improving family of open-source models for agentic coding, with strong tool-calling capabilities.
+- **Fonte:** https://ollama.com/search?q=coding
+
+
+### Pesquisa de 2026-10-17
+
+### Agent Canvas
+- **Tipo:** infrastructure
+- **Relevancia SDLC:** 4/5
+- **Viabilidade HW:** 5/5
+- **Descricao:** A visual workspace for AI agents, part of the OpenHands platform, enabling local SDLC automation and agentic workflows.
+- **Fonte:** https://github.com/OpenHands/openhands
+
+### Claude Code
+- **Tipo:** coding_agent
+- **Relevancia SDLC:** 4/5
+- **Viabilidade HW:** 5/5
+- **Descricao:** A coding agent that can be used locally or via API, suitable for planning and building code in an agentic workflow.
+- **Fonte:** https://www.xda-developers.com/use-claude-code-for-planning-but-a-local-model-for-building/
+
+
+### Pesquisa de 2026-10-09
+
+### CodeAF Coding Agent
+- **Tipo:** coding_agent
+- **Relevancia SDLC:** 4/5
+- **Viabilidade HW:** 4/5
+- **Descricao:** CodeAF is a coding agent that can be run locally with Ollama, providing a tested solution for local AI coding tasks.
+- **Fonte:** https://www.mindstudio.ai/blog/codeaf-coding-agent-ollama-local
+
+### Qwen3.8 27B
+- **Tipo:** model
+- **Relevancia SDLC:** 4/5
+- **Viabilidade HW:** 3/5
+- **Descricao:** Qwen3.8 27B is a large language model recommended for coding tasks, offering strong performance on agentic coding and tool use.
+- **Fonte:** https://atomic.chat/blog/guides/best-local-llms-for-coding
+
+### Ollama Context Length Extension
+- **Tipo:** technique
+- **Relevancia SDLC:** 3/5
+- **Viabilidade HW:** 5/5
+- **Descricao:** A technique to extend the context length of Ollama to 64,000 tokens by setting the OLLAMA_CONTEXT_LENGTH environment variable.
+- **Fonte:** https://www.marktechpost.com/2026/09/18/best-open-source-agent-harnesses-for-local-llms-in-2026/
+
+
+### Pesquisa de 2026-10-02
+
+### AutoGPT
+- **Tipo:** coding_agent
+- **Relevancia SDLC:** 4/5
+- **Viabilidade HW:** 3/5
+- **Descricao:** An open-source AI agent that automates complex tasks, including code generation and testing, with a focus on self-improving workflows.
+- **Fonte:** https://fast.io/resources/top-10-open-source-ai-agents/
+
+### Qwen 3.5-9B
+- **Tipo:** model
+- **Relevancia SDLC:** 4/5
+- **Viabilidade HW:** 5/5
+- **Descricao:** A local alternative to cloud-based models like Claude Code, offering strong performance for coding tasks on limited hardware.
+- **Fonte:** https://www.xda-developers.com/replaced-claude-local-9b-model-week-handled-95-work/
+
+
+### Pesquisa de 2026-09-18
+
+### Kimi K3
+- **Tipo:** model
+- **Relevancia SDLC:** 3/5
+- **Viabilidade HW:** 3/5
+- **Descricao:** An open-source LLM by Moonshot AI with high open-weight scores, suitable for coding tasks but requiring cluster resources for full utilization.
+- **Fonte:** https://pinggy.io/blog/best_open_source_self_hosted_llms_for_coding/
+
+### Open Interpreter
+- **Tipo:** technique
+- **Relevancia SDLC:** 4/5
+- **Viabilidade HW:** 5/5
+- **Descricao:** A technique that allows LLMs to run code locally, control the computer, and perform data and automation tasks, enhancing local SDLC automation.
+- **Fonte:** https://cline.ghost.io/top-11-open-source-autonomous-agents-frameworks-in-2025/
+
+
 ### Pesquisa de 2026-09-04
 
 ### Observer AI
