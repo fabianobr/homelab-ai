@@ -1,5 +1,9 @@
 # YouTube ETL — Mercado Automotivo
 
+> **Estado (2026-11-23): parado.** O timer foi removido em 2026-11-22 e o `llama3.2` saiu do
+> Ollama em 2026-11-23. Para religar: `docker exec ollama ollama pull llama3.2` e reinstalar
+> o timer de `systemd/` (ver [`docs/ollama-modelos.md`](../../docs/ollama-modelos.md)).
+
 Pipeline ETL semanal em **n8n** que monitora canais de YouTube do mercado
 automotivo (ex.: Brian Pasch, Autoline Network), extrai as legendas dos
 vídeos novos via **yt-dlp** (sem chave/cota — roda dentro do próprio

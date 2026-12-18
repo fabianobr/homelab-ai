@@ -1,6 +1,6 @@
 ollama_url: "http://localhost:11434"
 ollama_model: "qwen3:14b"
-ollama_fallback_model: "qwen3:8b"
+ollama_fallback_model: "qwen3.5:latest"
 searxng_url: "http://localhost:8080"
 ledger_path: "../../research/sdlc-agentico/cost-benefit.md"
 reports_dir: "./reports"
@@ -31,7 +31,7 @@ search:
   delay_seconds: 0.5
 
 # Fixed per-request limits keep qwen3:14b inside the 16 GB GPU budget. A failed,
-# timed-out, or invalid response is retried only once with qwen3:8b.
+# timed-out, or invalid response is retried only once with qwen3.5:latest.
 inference:
   num_ctx: 8192
   num_predict: 1400

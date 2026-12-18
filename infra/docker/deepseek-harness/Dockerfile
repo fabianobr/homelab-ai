@@ -1,6 +1,6 @@
-FROM node:22.23.2-bookworm-slim@sha256:83f487e0a63425e5b4d146fb5e5be574bcbe1b7b843d3ebafdd95eaf7767a7e5
+FROM node:24.22.3-bookworm-slim@sha256:dc26ae92c9fb15cf6b1d63e20f0944b2efe0f115b20e00be48fb23fceb061c54
 
-ARG DSH_VERSION=0.1.0-rc.7
+ARG DSH_VERSION=0.2.2-rc.5
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \

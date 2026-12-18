@@ -10,12 +10,12 @@ FROM alpine:3.22.5@sha256:14358309a308569c32bdc37e2e0e9694be33a9d99e68afb0f5ff33
 RUN apk add --no-cache python3 py3-pip build-base
 RUN python3 -m venv /venv && \
     /venv/bin/pip install --no-cache-dir \
-        pip==26.2.1 yt-dlp==2026.8.19 pyinstaller==6.22.2 && \
-    /venv/bin/pyinstaller --onefile --name yt-dlp --collect-all yt_dlp \
+        pip==26.2.1 yt-dlp==2026.10.26 yt-dlp-ejs==0.8.0 pyinstaller==6.22.2 && \
+    /venv/bin/pyinstaller --onefile --name yt-dlp --collect-all yt_dlp --collect-all yt_dlp_ejs \
         "$(/venv/bin/python3 -c 'import yt_dlp, os; print(os.path.join(os.path.dirname(yt_dlp.__file__), "__main__.py"))')" && \
     mv dist/yt-dlp /yt-dlp
 
-FROM docker.n8n.io/n8nio/n8n:2.35.7@sha256:166d7e3ca384afdffe75394bf00046c299d84a4bf17b19b35d6cf7773af0a147
+FROM n8nio/n8n:2.48.7@sha256:fabce3e9678a07d2dde83bd8f5124017f3ec457d0a3fc6b63bb4cec465d63861
 USER root
 COPY --from=yt-dlp-builder /yt-dlp /usr/local/bin/yt-dlp
 USER node

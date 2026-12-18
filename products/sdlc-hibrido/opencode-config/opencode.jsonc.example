@@ -11,5 +11,5 @@
       }
     }
   },
-  "model": "ollama/qwen2.5-coder:32b"
+  "model": "ollama/qwen3-coder:30b"
 }

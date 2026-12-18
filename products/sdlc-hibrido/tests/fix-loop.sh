@@ -42,7 +42,7 @@ for attempt in $(seq 1 "$MAX_RETRIES"); do
     exit 1
   fi
 
-  echo -e "  Enviando falhas ao Fix Agent (qwen2.5-coder:32b)..."
+  echo -e "  Enviando falhas ao Fix Agent (qwen3-coder:30b)..."
   FIX_START=$(date +%s)
 
   # Monta payload em arquivo temp (evita quoting hell — mesma abordagem do generate-files.sh)

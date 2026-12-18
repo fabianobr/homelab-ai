@@ -4,7 +4,7 @@
 #   sdlc-discovery  → Claude Sonnet (alta ambiguidade, julgamento)
 #   sdlc-review     → Claude Sonnet (qualidade, compliance)
 #   sdlc-codegen    → qwen3-coder:30b (lógica de negócio, SWE-bench 69.6%)
-#   sdlc-test       → qwen2.5-coder:32b (geração de testes com ACs explícitos)
+#   sdlc-test       → qwen3-coder:30b (geração de testes; qwen2.5-coder:32b não está instalado — trocado em 2026-11-22)
 #   sdlc-fix        → qwen3:14b thinking (debug local, fallback → Claude se travar)
 #   groq-fast-public → Qwen 3.6 27B sem reasoning (somente dados públicos,
 #                      fallback → qwen3.5 local 9.7B)
@@ -30,7 +30,7 @@ model_list:
 
   - model_name: sdlc-test
     litellm_params:
-      model: ollama/qwen2.5-coder:32b
+      model: ollama/qwen3-coder:30b
       api_base: http://ollama:11434
 
   - model_name: sdlc-fix

@@ -17,7 +17,7 @@ para o hardware do homelab e atualiza o backlog em `research/sdlc-agentico/backl
 
 - **Ollama** rodando em `http://localhost:11434` com pelo menos um modelo instalado
   - Preferencial: `qwen3:14b` (cabe integralmente na GPU de 16 GB)
-  - Fallbacks, em ordem: `qwen3:8b`, `llama3.2:latest`
+  - Fallbacks, em ordem: `qwen3.5:latest`
 - **Python 3.11+**
 - **SearXNG** em `http://localhost:8080` (opcional — usa DuckDuckGo se indisponível)
 

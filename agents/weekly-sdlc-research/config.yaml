@@ -3,8 +3,7 @@ ollama_url: "http://localhost:11434"
 # O limite de 2 tentativas evita manter a GPU ocupada durante toda a janela do timer.
 ollama_model: "qwen3:14b"
 ollama_fallback_models:
-  - "qwen3:8b"
-  - "llama3.2:latest"
+  - "qwen3.5:latest"
 ollama_max_attempts: 2
 ollama_timeout_seconds: 240
 ollama_options:

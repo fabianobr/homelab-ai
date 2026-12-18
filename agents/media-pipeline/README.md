@@ -3,6 +3,11 @@
 Pipeline de geração e distribuição de memes via IA — um experimento de produto de nicho
 que prova o uso do homelab para geração de mídia em lote.
 
+> **Estado (2026-11-23): desligado.** Último commit do repo do pipeline em 2026-08-29, sem
+> timer. Os modelos dele (`qwen2.5vl:7b`, `gemma3:12b`; `qwen3:8b` já não estava instalado)
+> foram removidos do Ollama — histórico e como religar em
+> [`docs/ollama-modelos.md`](../../docs/ollama-modelos.md).
+
 ## O que foi construído
 
 Pipeline automatizado que usa **ComfyUI** (geração de imagem com Stable Diffusion, GPU local)

@@ -101,7 +101,7 @@ echo ""
 # ─────────────────────────────────────────────
 # ETAPA 2: Spec → Arquivos (WF3 × 4)
 # ─────────────────────────────────────────────
-echo -e "${YELLOW}[2/3] Spec → Código (qwen2.5-coder:32b, contexto progressivo)${NC}"
+echo -e "${YELLOW}[2/3] Spec → Código (qwen3-coder:30b, contexto progressivo)${NC}"
 T2=$(date +%s)
 
 bash "$SCRIPT_DIR/generate-files.sh" "$SPEC_FILE" "$OUTPUT_DIR"
@@ -129,7 +129,7 @@ echo "$PYTEST_OUT"
 AUTO_FIXES=0
 if [ "$PYTEST_EXIT" -ne 0 ]; then
   echo ""
-  echo -e "${YELLOW}[4/4] Auto-fix loop (WF4 — qwen2.5-coder:32b)${NC}"
+  echo -e "${YELLOW}[4/4] Auto-fix loop (WF4 — qwen3-coder:30b)${NC}"
   if bash "$SCRIPT_DIR/fix-loop.sh" "$OUTPUT_DIR" "$SPEC_FILE" 3; then
     PYTEST_EXIT=0
     AUTO_FIXES=$(grep -c "Corrigido:" /dev/stdin 2>/dev/null || true)
