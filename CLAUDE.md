@@ -184,6 +184,33 @@ engine é compilado no host com CUDA/DeepGEMM para `sm_120`. Sobe sob demanda co
 ~16–21 GB de RAM, então **não convive com o ComfyUI ligado** — o script recusa subir com menos
 de 20 GB livres. Armadilhas e medições em `docs/colibri.md`.
 
+## Discos — três camadas
+
+Desde 2026-12-08 o host tem três discos, e cada dado mora no que tem a velocidade de que
+precisa. Plano, medições e ordem de execução em `docs/superpowers/plans/2026-12-07-ssd-data.md`.
+
+| Montagem | Disco | O que mora lá |
+|---|---|---|
+| `/` | NVMe 1 TB (sistema) | SO, home, código, venvs |
+| `/data` | NVMe 1 TB PCIe 4.0 (~3 GB/s) | Docker (`/data/docker`), **containerd** (`/data/containerd`), modelos (`/data/models/{ollama,comfyui}`) |
+| `/mnt/archive` | HDD 2,5" 5400 rpm (~68 MB/s) | dado frio, leitura sequencial (vídeos da dashcam) |
+
+- **Este Docker usa o containerd image store** (`driver-type: io.containerd.snapshotter.v1`
+  em `docker info`): imagens e camadas ficam no root do **containerd**, não no `data-root`
+  do Docker. Mover o Docker de disco exige mudar os dois (`/etc/docker/daemon.json` e
+  `/etc/containerd/config.toml`) — mudar só o `data-root` move ~6 GB e deixa ~80 GB para trás.
+- **`/mnt/models` é bind mount de `/data/models`** (fstab), mantido só para o compose do
+  ComfyUI e os symlinks em `models/` (que apontam para `/mnt/models/comfyui/...`) seguirem
+  válidos. Até 2026-12-08 era o HDD: doc antigo que chama `/mnt/models` de HDD está
+  desatualizado.
+- `docker.service` e `containerd.service` têm drop-in `RequiresMountsFor=/data`: sem o SSD
+  o Docker não sobe, em vez de subir vazio. Os mounts do fstab são por UUID com `nofail` —
+  o nome `nvmeXn1` dos dois SSDs troca entre boots.
+- `OLLAMA_DATA_DIR` no `homelab.env` aponta para `/data/models/ollama`.
+- Abrir o gabinete para trocar disco já desalojou a GPU uma vez (2026-12-07: "NVRM: No
+  NVIDIA GPU found", e o Ollama caiu com erro de CDI, que era só sintoma). Se a GPU sumir
+  depois de mexer no hardware, `lspci | grep 10de` antes de investigar driver ou CDI.
+
 ## Portas nunca expostas diretamente na internet
 
 - Ollama `11434`

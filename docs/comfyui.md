@@ -36,6 +36,22 @@ Esse hostname deve apontar pelo Cloudflare Tunnel para `http://localhost:8188` e
 
 ## Onde os modelos vivem — NVMe quente, HDD frio
 
+> **Superado em 2026-12-08.** Entrou um SSD NVMe dedicado (`/data`, ~3 GB/s) e
+> `/mnt/models` deixou de ser o HDD: virou **bind mount de `/data/models`** (fstab), mantido
+> só para os symlinks e o compose continuarem válidos sem edição. Todos os modelos que
+> estavam no HDD foram copiados para `/data/models/comfyui` (nome e tamanho conferidos) e a
+> cópia do HDD foi apagada — a lista dos arquivos está em
+> `/data/models/comfyui/.REMOVIDO-copia-hdd-2026-12-08.txt`. O HDD agora é `/mnt/archive`
+> (dado frio, não modelos). Consequências:
+>
+> - "mover modelo frio para `/mnt/models`" hoje é **mover para o SSD** — continua sendo o
+>   destino certo para tirar modelo da raiz, e agora sem penalidade de carga;
+> - o `restore-to-nvme.sh` foi renomeado para `restore-to-nvme.sh.obsoleto-2026-12-08`:
+>   rodá-lo agora copiaria do SSD para a raiz e apagaria a cópia do SSD;
+> - as medições e números abaixo descrevem o arranjo de 2026-08-30 e ficam como histórico.
+>
+> Plano, medições e ordem de execução: `docs/superpowers/plans/2026-12-07-ssd-data.md`.
+
 Esta máquina tem dois discos, e a diferença entre eles é grande o bastante para ditar
 onde cada modelo mora. Medido em 2026-08-30, leitura com o page cache evictado:
 

@@ -16,7 +16,10 @@ hardware:
   ram:
     total_gb: 32
   storage:
-    primary: "NVMe SSD"
+    # Três camadas desde 2026-12-08 (docs/superpowers/plans/2026-12-07-ssd-data.md)
+    primary: "NVMe SSD 1 TB — sistema, home, código"
+    data: "NVMe SSD 1 TB PCIe 4.0 — Docker/containerd e modelos (Ollama, ComfyUI)"
+    archive: "HDD 2,5\" 1 TB — arquivo frio (vídeos)"
 
 network:
   cloudflare:
