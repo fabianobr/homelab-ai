@@ -17,11 +17,17 @@ policy:
   auto_apply_safe: false
   auto_apply_max_gib: 20
 
+# Três camadas desde 2026-12-08 (docs/superpowers/plans/2026-12-07-ssd-data.md):
+# "/" = NVMe do sistema; "/data" = SSD rápido (Docker/containerd + modelos);
+# "/mnt/archive" = HDD frio. "/mnt/models" é bind de /data/models — não listar,
+# senão o mesmo disco aparece duas vezes.
 filesystems:
   - mount: "/"
     role: "root"
-  - mount: "/mnt/models"
+  - mount: "/data"
     role: "model-store"
+  - mount: "/mnt/archive"
+    role: "archive"
 
 caches:
   pip: "$HOME/.cache/pip"
