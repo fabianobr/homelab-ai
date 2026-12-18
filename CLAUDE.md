@@ -44,11 +44,11 @@ catch-up se a máquina estiver desligada no horário. Cada agente traz seu `syst
 | Agente | Quando | Motor | Estado |
 |---|---|---|---|
 | `carwatch/` | Sáb 09:00 | Claude Haiku + Postgres | 🟢 timer ativo |
-| `youtube-etl/` | Sex 18:00 | n8n + Ollama (`llama3.2`) | 🟢 timer ativo |
-| `weekly-sdlc-research/` | Sex 19:00 | SearXNG + Ollama (`qwen3:14b`) | 🟢 timer ativo |
-| `weekly-cost-benefit/` | Sex 20:00 | SearXNG + Ollama | 🟢 timer ativo |
+| `youtube-etl/` | Sex 18:00 | n8n + Ollama (`llama3.2`, removido) | ⏸️ parado — timer removido em 2026-11-22 |
+| `weekly-sdlc-research/` | Sex 19:00 | SearXNG + Ollama (`qwen3:14b`) | ⏸️ parado — timer removido em 2026-11-22 |
+| `weekly-cost-benefit/` | Sex 20:00 | SearXNG + Ollama | ⏸️ parado — timer removido em 2026-11-22 |
 | `weekly-disk-guardian/` | Seg 10:00 | coletores locais | 🟢 timer ativo |
-| `media-pipeline/` | — | — | 📤 código migrado para repo próprio; a pasta é só um ponteiro |
+| `media-pipeline/` | — | — | 📤 código migrado para repo próprio; ⏸️ desligado (modelos removidos do Ollama em 2026-11-23) |
 
 Convenções dos agentes:
 
@@ -280,5 +280,6 @@ homelab-ai/
 │   ├── lib/                 ← helpers compartilhados (telegram_notify.py)
 │   └── claude-code.md, codex.md, continue-dev.md  ← configs por ferramenta
 └── docs/                    ← docs de serviços (comfyui, n8n, ltx-video, etc.)
+    ├── ollama-modelos.md    ← modelos mantidos no Ollama, quem usa cada um, histórico de remoções
     └── superpowers/plans/   ← planos de implementação versionados (n8n PoC, fases do CarWatch)
 ```
